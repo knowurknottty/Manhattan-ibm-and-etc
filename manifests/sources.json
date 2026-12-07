@@ -9,8 +9,8 @@
       "sha256": "f69f26eee2a4085dbea2660e99fb0b57a76a21871f5773cce6c3d6fec0ccc396",
       "retrieved": "2026-12-07",
       "license": "CC BY 4.0 (arXiv icon); code Apache-2.0 to verify in repo",
-      "pushed_to_github": false,
-      "push_note": "Binary PDF excluded by UTF-8 snapshot connector; manifested here"
+      "pushed_to_github": true,
+      "push_note": "Vendored via governed CAPT Node/gh; CC BY 4.0 verified before push"
     },
     {
       "title": "Illusion of Multi-Agent Advantage",
@@ -20,8 +20,8 @@
       "sha256": "9f510c45990c78649ca2ef298b8e46c2ab4b011bfb6bfb4a797139e2b27ac159",
       "retrieved": "2026-12-07",
       "license": "arXiv license to verify on abs page",
-      "pushed_to_github": false,
-      "push_note": "Binary PDF excluded by UTF-8 snapshot connector; manifested here"
+      "pushed_to_github": true,
+      "push_note": "Vendored via governed CAPT Node/gh; CC BY 4.0 verified before push"
     },
     {
       "title": "Microsoft Agensh",
@@ -32,7 +32,7 @@
       "retrieved": "2026-12-07",
       "license": "arXiv license to verify; code MIT per secondary summary, verify repo",
       "pushed_to_github": false,
-      "push_note": "Binary PDF excluded by UTF-8 snapshot connector; manifested here"
+      "push_note": "Local/link-manifest only; redistribution license unverified"
     },
     {
       "title": "Anthropic Worse Together",
@@ -42,8 +42,8 @@
       "sha256": "d57efb1e2019b8ffbe2a19cddc0c50e927b8dc66421150ec53f0654fc791ff7e",
       "retrieved": "2026-12-07",
       "license": "CC BY 4.0 per secondary summary; verify paper",
-      "pushed_to_github": false,
-      "push_note": "Binary PDF excluded by UTF-8 snapshot connector; manifested here"
+      "pushed_to_github": true,
+      "push_note": "Vendored via governed CAPT Node/gh; CC BY 4.0 verified before push"
     },
     {
       "title": "Token-Budget Theory",
@@ -54,7 +54,7 @@
       "retrieved": "2026-12-07",
       "license": "arXiv license to verify",
       "pushed_to_github": false,
-      "push_note": "Binary PDF excluded by UTF-8 snapshot connector; manifested here"
+      "push_note": "Local/link-manifest only; redistribution license unverified"
     }
   ],
   "linked_sources": [
@@ -108,6 +108,50 @@
       "title": "Microsoft Copilot harness PDF",
       "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/attachments/gxcuf89792/copilot-studio-blog/61/1/MSFT%20harness%20in%20MCS%20Quality%20November%202026.pdf",
       "error": "HTTP 403 on direct curl 2026-12-07"
+    }
+  ],
+  "ibm_leads": [
+    {
+      "title": "Exgentic code",
+      "url": "https://github.com/Exgentic/exgentic",
+      "license": "Apache-2.0",
+      "retrieved_head": "ae8d10f7f1e29d2b08d8a5d41bafa16836004998"
+    },
+    {
+      "title": "Exgentic Agent LLM Traces blog",
+      "url": "https://huggingface.co/blog/michalshmu/exgentic-agent-llm-traces-v2",
+      "license": "dataset license not verified",
+      "date": "2026-10-04"
+    },
+    {
+      "title": "ErrorMap",
+      "url": "https://github.com/IBM/ErrorMap",
+      "license": "not verified"
+    },
+    {
+      "title": "IBM CLEAR",
+      "url": "https://github.com/IBM/CLEAR",
+      "license": "Apache-2.0"
+    },
+    {
+      "title": "Every Eval Ever datastore",
+      "url": "https://huggingface.co/datasets/evaleval/EEE_datastore",
+      "license": "MIT collection; original-source terms preserved"
+    },
+    {
+      "title": "CUGA",
+      "url": "https://github.com/cuga-project/cuga-agent",
+      "license": "Apache-2.0"
+    },
+    {
+      "title": "Governance by Construction",
+      "url": "https://arxiv.org/pdf/2605.20874",
+      "license": "CC BY 4.0 paper"
+    },
+    {
+      "title": "HAL",
+      "url": "https://arxiv.org/abs/2510.11977v1",
+      "license": "not verified"
     }
   ]
 }

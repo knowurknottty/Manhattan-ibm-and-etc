@@ -1,6 +1,6 @@
 # Source manifest
 
-Retrieved 2026-12-07. CC BY 4.0 PDFs (IBM, Illusion, Anthropic Worse Together) vendored under sources/papers/ via gh 2026-12-07; Agensh and Token-Budget Theory remain link/manifest-only, redistribution license unverified.
+Retrieved 2026-12-07. IBM, Illusion, and Worse Together PDFs vendored via governed CAPT Node/gh. Agensh and Token-Budget PDFs remain local/link-only pending redistribution-license verification.
 
 | Title | Bytes | SHA256 | License note | URL |
 |---|---:|---|---|---|
@@ -25,3 +25,19 @@ Retrieved 2026-12-07. CC BY 4.0 PDFs (IBM, Illusion, Anthropic Worse Together) v
 
 ## Failed download
 - Microsoft Copilot harness PDF: HTTP 403 direct curl; linked above, findings from search-indexed primary PDF text.
+
+## IBM leads / author-graph sources (report 10)
+- Exgentic code (Apache-2.0; retrieved HEAD ae8d10f7f1e29d2b08d8a5d41bafa16836004998): https://github.com/Exgentic/exgentic
+- Exgentic traces blog (2026-10-04; dataset license not verified): https://huggingface.co/blog/michalshmu/exgentic-agent-llm-traces-v2
+- ErrorMap (license not verified): https://arxiv.org/abs/2601.15812 ; https://github.com/IBM/ErrorMap
+- Agentic CLEAR / IBM CLEAR (Apache-2.0): https://arxiv.org/html/2605.22608 ; https://github.com/IBM/CLEAR
+- Growing Pains: https://arxiv.org/abs/2604.12843
+- Every Eval Ever (datastore MIT; original-source terms preserved): https://arxiv.org/abs/2606.14516 ; https://huggingface.co/datasets/evaleval/EEE_datastore
+- Evaluation Cards: https://arxiv.org/abs/2606.09809v2
+- Robustness: https://arxiv.org/abs/2602.03344
+- Proactivity: https://arxiv.org/abs/2609.37236v1
+- CUGA (Apache-2.0): https://github.com/cuga-project/cuga-agent
+- Governance by Construction (CC BY 4.0 paper): https://arxiv.org/pdf/2605.20874
+- ST-WebAgentBench: https://arxiv.org/abs/2410.06703
+- HAL (license not verified): https://arxiv.org/abs/2510.11977v1
+- CUBE: https://arxiv.org/html/2603.15798

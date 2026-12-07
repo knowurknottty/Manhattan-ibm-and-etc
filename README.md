@@ -14,6 +14,7 @@ Retrieved/compiled: 2026-12-07 (America/Chicago). Owner direction: mine IBM Gene
 - [Implications / experiments for CAPT-Manhattan](reports/07-implications-experiments.md)
 - [Risks / counterevidence](reports/08-risks-counterevidence.md)
 - [Source manifest](manifests/SOURCES.md) · [machine manifest](manifests/sources.json)
+- [IBM leads / author graph](reports/10-ibm-leads-and-author-graph.md)
 - [3x recursion pass log](reports/09-recursion-pass-log.md)
 
 ## Timing map (exact dates; proximity ≠ intent)
@@ -30,7 +31,7 @@ Retrieved/compiled: 2026-12-07 (America/Chicago). Owner direction: mine IBM Gene
 | 2026-12-07 | This warehouse | Kirk-directed mining |
 
 ## Provenance / method
-Primary sources first: IBM Research, arXiv papers, Anthropic Alignment, Microsoft Research, DeepMind. Secondary summaries used only for discovery. PDFs downloaded locally under `sources/papers/` in the working warehouse; GitHub snapshot push is UTF-8-only, so binary PDFs are manifested with URL/hash/license here rather than vendored through that connector. Code/data are pinned by URL/repo reference, not bulk-vendored.
+Primary sources first: IBM Research, arXiv papers, Anthropic Alignment, Microsoft Research, DeepMind. Secondary summaries used only for discovery. Three CC BY PDFs are vendored under `sources/papers/` via governed CAPT Node/gh; two PDFs with unverified redistribution licenses remain local/link-manifest only. Code/data are pinned by URL/repo reference, not bulk-vendored.
 
 
 ## Claim discipline
