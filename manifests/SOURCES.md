@@ -1,6 +1,6 @@
 # Source manifest
 
-Retrieved 2026-12-07. Binary PDFs downloaded in local warehouse; not pushed through UTF-8-only GitHub snapshot connector.
+Retrieved 2026-12-07. CC BY 4.0 PDFs (IBM, Illusion, Anthropic Worse Together) vendored under sources/papers/ via gh 2026-12-07; Agensh and Token-Budget Theory remain link/manifest-only, redistribution license unverified.
 
 | Title | Bytes | SHA256 | License note | URL |
 |---|---:|---|---|---|
