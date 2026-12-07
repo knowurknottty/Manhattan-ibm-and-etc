@@ -31,7 +31,7 @@ Retrieved/compiled: 2026-12-07 (America/Chicago). Owner direction: mine IBM Gene
 | 2026-12-07 | This warehouse | Kirk-directed mining |
 
 ## Provenance / method
-Primary sources first: IBM Research, arXiv papers, Anthropic Alignment, Microsoft Research, DeepMind. Secondary summaries used only for discovery. Three CC BY PDFs are vendored under `sources/papers/` via governed CAPT Node/gh; two PDFs with unverified redistribution licenses remain local/link-manifest only. Code/data are pinned by URL/repo reference, not bulk-vendored.
+Primary sources first: IBM Research, arXiv papers, Anthropic Alignment, Microsoft Research, DeepMind. Secondary summaries used only for discovery. Three CC BY PDFs are vendored under `sources/papers/` via governed CAPT Node/gh; two PDFs with unverified redistribution licenses remain local/link-manifest only. Code/data are pinned by URL/repo reference, not bulk-vendored. Report 10 includes Kirk's second-pass why-ledger: resolved vs partially resolved vs unresolved whys for architectures, models, benchmarks, authors, timing, funding, omissions, failure cells, and release artifacts.
 
 
 ## Claim discipline
