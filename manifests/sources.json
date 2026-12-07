@@ -1,0 +1,113 @@
+{
+  "retrieved": "2026-12-07",
+  "downloaded_papers": [
+    {
+      "title": "IBM General Agent Evaluation",
+      "url": "https://arxiv.org/pdf/2602.22953v2",
+      "local_path": "sources/papers/ibm-general-agent-evaluation-arxiv-2602.22953v2.pdf",
+      "bytes": 2041617,
+      "sha256": "f69f26eee2a4085dbea2660e99fb0b57a76a21871f5773cce6c3d6fec0ccc396",
+      "retrieved": "2026-12-07",
+      "license": "CC BY 4.0 (arXiv icon); code Apache-2.0 to verify in repo",
+      "pushed_to_github": false,
+      "push_note": "Binary PDF excluded by UTF-8 snapshot connector; manifested here"
+    },
+    {
+      "title": "Illusion of Multi-Agent Advantage",
+      "url": "https://arxiv.org/pdf/2606.13003v2",
+      "local_path": "sources/papers/illusion-multi-agent-advantage-arxiv-2606.13003v2.pdf",
+      "bytes": 1935975,
+      "sha256": "9f510c45990c78649ca2ef298b8e46c2ab4b011bfb6bfb4a797139e2b27ac159",
+      "retrieved": "2026-12-07",
+      "license": "arXiv license to verify on abs page",
+      "pushed_to_github": false,
+      "push_note": "Binary PDF excluded by UTF-8 snapshot connector; manifested here"
+    },
+    {
+      "title": "Microsoft Agensh",
+      "url": "https://arxiv.org/pdf/2609.26781",
+      "local_path": "sources/papers/microsoft-agensh-arxiv-2609.26781.pdf",
+      "bytes": 1324480,
+      "sha256": "b355896c23cc3a8535127d4a6f65671bd78f02366b3386c03e6af61524ade82a",
+      "retrieved": "2026-12-07",
+      "license": "arXiv license to verify; code MIT per secondary summary, verify repo",
+      "pushed_to_github": false,
+      "push_note": "Binary PDF excluded by UTF-8 snapshot connector; manifested here"
+    },
+    {
+      "title": "Anthropic Worse Together",
+      "url": "https://arxiv.org/pdf/2610.00583",
+      "local_path": "sources/papers/anthropic-worse-together-arxiv-2610.00583.pdf",
+      "bytes": 3411183,
+      "sha256": "d57efb1e2019b8ffbe2a19cddc0c50e927b8dc66421150ec53f0654fc791ff7e",
+      "retrieved": "2026-12-07",
+      "license": "CC BY 4.0 per secondary summary; verify paper",
+      "pushed_to_github": false,
+      "push_note": "Binary PDF excluded by UTF-8 snapshot connector; manifested here"
+    },
+    {
+      "title": "Token-Budget Theory",
+      "url": "https://arxiv.org/pdf/2610.23246",
+      "local_path": "sources/papers/token-budget-theory-arxiv-2610.23246.pdf",
+      "bytes": 772391,
+      "sha256": "0352655168fd88c698b5a0dd6108067672f72dc960bbf0bc261f83770f2baedb",
+      "retrieved": "2026-12-07",
+      "license": "arXiv license to verify",
+      "pushed_to_github": false,
+      "push_note": "Binary PDF excluded by UTF-8 snapshot connector; manifested here"
+    }
+  ],
+  "linked_sources": [
+    {
+      "title": "IBM publication page",
+      "url": "https://research.ibm.com/publications/general-agent-evaluation"
+    },
+    {
+      "title": "Exgentic leaderboard",
+      "url": "https://exgentic.ai/"
+    },
+    {
+      "title": "Exgentic code",
+      "url": "https://github.com/Exgentic/exgentic"
+    },
+    {
+      "title": "Anthropic Worse Together",
+      "url": "https://alignment.anthropic.com/2026/worse-together/"
+    },
+    {
+      "title": "Anthropic multi-agent research",
+      "url": "https://www.anthropic.com/research/multi-agent-research-system"
+    },
+    {
+      "title": "Microsoft Agensh page",
+      "url": "https://www.microsoft.com/en-us/research/publication/agensh-scaling-organizational-intelligence-to-1024-agents/"
+    },
+    {
+      "title": "Microsoft Copilot harness PDF",
+      "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/attachments/gxcuf89792/copilot-studio-blog/61/1/MSFT%20harness%20in%20MCS%20Quality%20November%202026.pdf"
+    },
+    {
+      "title": "DeepMind Co-Scientist",
+      "url": "https://deepmind.google/blog/co-scientist-a-multi-agent-ai-partner-to-accelerate-research/"
+    },
+    {
+      "title": "DeepMind multi-agent safety funding",
+      "url": "https://deepmind.google/blog/investing-in-multi-agent-ai-safety-research/"
+    },
+    {
+      "title": "DeepMind quantum agent teams",
+      "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/"
+    },
+    {
+      "title": "OpenAI Defense Factory",
+      "url": "https://openai.com/the-defense-factory/"
+    }
+  ],
+  "failed_downloads": [
+    {
+      "title": "Microsoft Copilot harness PDF",
+      "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/attachments/gxcuf89792/copilot-studio-blog/61/1/MSFT%20harness%20in%20MCS%20Quality%20November%202026.pdf",
+      "error": "HTTP 403 on direct curl 2026-12-07"
+    }
+  ]
+}
